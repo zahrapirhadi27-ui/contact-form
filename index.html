@@ -1,40 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
-</head>
-<body style="background-color: rgb(223, 241, 231);">
-    <div style="background-color: aliceblue; width:50%
-    ; padding: 24px; margin-top: 100px;">
-        <h1 style="padding-bottom: 24px; font-size: 24px;">Contact Us</h1>
-        <form>
-            <form> <div>
-   
-         
-         <label for="first-name"> first name</i>"
-            <input type="text" name="first-name" id="first-name">
-        </div></form>
-      
-
-    <div>
-         <label for="last-name">last name</i>"
-            <input type="text" name="last-name" id="last-name">
-        
-    </div>
-<div class="Query Type *">
-    <h4> Query Type *</h4>
-    <input type="radio" name="Query Type ">
-    <label for="enquiary">General Enquiry</label> 
-</div>
-<div>
-     <input type="radio" name="Query Type ">
-    <label for="enquiary">General Enquiry</label> 
-
-</div>
-   </form>
-    </div>
-    
-</body>
+  </head>
+  <body>
+    <h1>Contact Us</h1>
+    <form>
+      <div>
+        <label for="first-name">First Name *</label>
+        <input type="text" id="first-name" name="first-name" />
+      </div>
+      <br />
+      <div>
+        <label for="last-name">Last Name *</label>
+        <input name="last-name" id="last-name" type="text" />
+      </div>
+      <br />
+      <div>
+        <label for="Email-address">Email address</label>
+        <input type="email" name="Email-address" id="Email-address" />
+      </div>
+      <br />
+      <div>
+        <h4>Query Type *</h4>
+        <br />
+        <label for="General Enquiry">General Enquiry</label>
+        <input id="General Enquiry" name="General Enquiry" type="radio">
+        <label for="Support Request">Support Request</label>
+        <input id="Support Request" name="Support Request" type="radio">
+      </div>
+      <br />
+      <div>
+        <h4>Message *</h4>
+        <textarea rows="10" cols="80"></textarea>
+      </div>
+      <be />
+      <div>
+        <label for="I consent to being contacted by the team. *">I consent to being contacted by the team. *</label>
+        <input id="I consent to being contacted by the team. *" name="I consent to being contacted by the team. *" type="radio">
+      </div>
+      <br />
+      <button type="submit">submit</button>
+    </form>
+  </body>
 </html>
